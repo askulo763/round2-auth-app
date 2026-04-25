@@ -1,0 +1,9 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://vvhkticvpouinbddpoxz.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ2aGt0aWN2cG91aW5iZGRwb3h6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcwNjA1OTYsImV4cCI6MjA5MjYzNjU5Nn0.-AG0JJophiMiS7zqCj4K1QXy3LdbTsrtIw1kk9iCPl4"
+  }
+}
